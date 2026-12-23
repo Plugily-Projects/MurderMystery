@@ -1,3 +1,6 @@
+### 2.1.14 Release (23.12.2026)
+* Changed Minigamesbox to 1.4.17
+
 ### 2.1.13 Release (23.12.2026)
 * Changed Minigamesbox to 1.4.16
 
